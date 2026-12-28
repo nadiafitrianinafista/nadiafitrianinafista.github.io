@@ -188,3 +188,4 @@ nav a.cvbtn{background:var(--ink);color:#fff;padding:8px 18px;border-radius:99px
 nav a.cvbtn:hover{transform:translateY(-2px) rotate(-2deg)}
 @media (max-width:480px){nav{gap:12px}nav a{font-size:.95rem}nav a.cvbtn{padding:7px 14px}}
 .logo img{height:44px}
+.page h1{padding-bottom:.2em}.page h2,.cv h3,.card h3{padding-bottom:.12em}
